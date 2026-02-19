@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'IS31FL3731_QFLS2_TR'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Lumissil Microsystems", "IS31FL3731-QFLS2-TR" (!) = "", "QFN40P400X400X80-29N-D", "Quad Flat No-Lead", "870-31FL3731-QFLS2TR", "https://www.mouser.co.uk/ProductDetail/Lumissil/IS31FL3731-QFLS2-TR?qs=NHTRUjBBRiOPbwMVKCCIoA%3D%3D", "IS31FL3731-QFLS2-TR", "https://www.arrow.com/en/products/is31fl3731-qfls2-tr/integrated-silicon-solution-inc?utm_currency=USD&region=nac", "LED Driver 144 Segment 28-Pin QFN EP T/R", "https://www.lumissil.com/assets/pdf/core/IS31FL3731_DS.pdf", "0.8 mm"
+END_PART
+
+END.

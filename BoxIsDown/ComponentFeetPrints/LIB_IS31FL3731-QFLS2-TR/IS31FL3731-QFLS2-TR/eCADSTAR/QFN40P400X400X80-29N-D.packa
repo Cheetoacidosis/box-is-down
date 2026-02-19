@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "IS31FL3731-QFLS2-TR"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2023-04-26-10:16:46)
+    (mountForm default
+        (footprintRef "QFN40P400X400X80-29N-D")
+        (spec "System")
+    )
+)

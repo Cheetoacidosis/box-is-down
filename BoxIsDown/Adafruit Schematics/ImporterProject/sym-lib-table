@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 0)
+  (lib (name "ImporterProject-eagle-import")(type "KiCad")(uri "${KIPRJMOD}/ImporterProject-eagle-import.kicad_sym")(options "")(descr ""))
+)

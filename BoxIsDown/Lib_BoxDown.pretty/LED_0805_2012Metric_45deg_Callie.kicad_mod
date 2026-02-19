@@ -1,0 +1,212 @@
+(footprint "LED_0805_2012Metric_45deg_Callie"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
+	(tags "LED")
+	(property "Reference" "REF**"
+		(at -1 -1 45)
+		(layer "User.1")
+		(uuid "9a574434-37f3-4a60-9eed-b09445653cda")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.0625)
+			)
+		)
+	)
+	(property "Value" "LED_0805_2012Metric_45deg_Callie"
+		(at 0 1.65 0)
+		(layer "F.Fab")
+		(uuid "1668b3d5-f50f-4a16-afc6-0d57c5012ab2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "685faf60-b05b-48b5-bb8a-b67f5ff08d78")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e4a09e98-c990-4bb8-8c06-039cf0f1de5b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.870297 0.512652)
+		(end -0.512652 1.870297)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2cb4e9fb-23de-45be-b00e-299a1d08d018")
+	)
+	(fp_line
+		(start -0.512652 1.870297)
+		(end 1.385929 -0.028284)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4c778088-36fa-47e5-9fc2-058f4c27985f")
+	)
+	(fp_line
+		(start 0.028284 -1.385929)
+		(end -1.870297 0.512652)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bab19693-c89b-4709-8215-fb367cfb8d28")
+	)
+	(fp_line
+		(start -1.859691 0.516188)
+		(end 0.516188 -1.859691)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "75866844-01ea-4869-8a13-57722f544d96")
+	)
+	(fp_line
+		(start -0.516188 1.859691)
+		(end -1.859691 0.516188)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "cc2af1c8-7c08-4845-8a63-1f14c14a3cf7")
+	)
+	(fp_line
+		(start 0.516188 -1.859691)
+		(end 1.859691 -0.516188)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c1356230-a7e6-4b1b-a5a5-d95e5fe9e7aa")
+	)
+	(fp_line
+		(start 1.859691 -0.516188)
+		(end -0.516188 1.859691)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f478012f-53eb-4591-a3d3-719d913666aa")
+	)
+	(fp_line
+		(start -0.919239 0.070711)
+		(end -0.919239 0.494975)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bf915a72-004c-4d1b-a5a5-ced69e070e10")
+	)
+	(fp_line
+		(start -0.919239 0.494975)
+		(end -0.282843 1.131371)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "964c5919-9727-4e1f-ac74-423a4e6a0d4c")
+	)
+	(fp_line
+		(start -0.282843 1.131371)
+		(end 1.131371 -0.282843)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e6d0bf79-59ac-4374-ac51-49eeeebb5a41")
+	)
+	(fp_line
+		(start 0.282843 -1.131371)
+		(end -0.919239 0.070711)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c39cd531-2bea-4bf4-9a10-106422cab42e")
+	)
+	(fp_line
+		(start 1.131371 -0.282843)
+		(end 0.282843 -1.131371)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b1991794-8f44-4ffa-bbdc-1bae419ea206")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 45)
+		(layer "F.Fab")
+		(uuid "15af99e8-ff9e-4943-8d73-7c83372019c7")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.662913 0.662913 45)
+		(size 0.975 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "bd960d8b-8126-4a69-982c-dfaa0e5640d5")
+	)
+	(pad "2" smd roundrect
+		(at 0.662913 -0.662913 45)
+		(size 0.975 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "81693980-8d3b-4e08-afcd-7d7e8a62fc40")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -45)
+		)
+	)
+)

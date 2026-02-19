@@ -1,0 +1,12 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "3febbf4d-7243-4436-ae9f-9853ade8d8e2")
+	(paper "A4")
+	(title_block
+		(date "2025-10-27")
+		(rev "R 1.0-A")
+	)
+	(lib_symbols)
+)

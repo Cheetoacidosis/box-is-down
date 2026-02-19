@@ -1,0 +1,7 @@
+### Footprint positions - created on 2025-11-03T10:53:45-0700 ###
+### Printed by KiCad version 9.0.6
+## Unit = mm, Angle = deg.
+## Side : bottom
+# Ref     Val                Package                                                   PosX       PosY       Rot  Side
+RPi_1     Raspberry_Pi_Zero  Raspberry_Pi_Zero_Socketed_THT_MountingHoles_Callie   122.2500   -98.2500  -90.0000  bottom
+## End

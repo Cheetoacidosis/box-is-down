@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "BoxIsDown-eagle-import")(type "KiCad")(uri "${KIPRJMOD}/BoxIsDown-eagle-import.kicad_sym")(options "")(descr ""))
+  (lib (name "IS31FL3731-QFLS2-TR")(type "KiCad")(uri "/var/home/chase/School/ECE-PCB/PROJECT/ComponentFeetPrints/LIB_IS31FL3731-QFLS2-TR/IS31FL3731-QFLS2-TR/KiCad/IS31FL3731-QFLS2-TR.kicad_sym")(options "")(descr ""))
+  (lib (name "Lib_BoxDown")(type "KiCad")(uri "${KIPRJMOD}/Lib_BoxDown.kicad_sym")(options "")(descr ""))
+)

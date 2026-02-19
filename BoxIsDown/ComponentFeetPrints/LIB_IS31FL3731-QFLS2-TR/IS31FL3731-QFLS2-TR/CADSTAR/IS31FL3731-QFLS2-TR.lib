@@ -1,0 +1,18 @@
+.IS31FL3731-QFLS2-TR :1 ;LED Driver 144 Segment 28-Pin QFN EP T/R
+QFN40P400X400X80-29N-D
+*STM IC
+*NGS
+*PLB 1="CA9" 2="VCC" 3="SDB" 4="INTB" 5="GND" 6="R_EXT" 7="CB1" 8="CB2" 9="CB3" 10="CB4" 11="CB5" 12="CB6" 13="CB7" 14="CB8" 15="CB9" 16="C_FILT" 17="IN" 18="AD" 19="SDA" 20="SCL" 21="CA1" 22="CA2" 23="CA3" 24="CA4" 25="CA5" 26="CA6" 27="CA7" 28="CA8" 29="EP"
+*MXP 29
+*DFN IS31FL3731-QFLS2-TR
+~!Manufacturer_Name (Lumissil Microsystems)
+~!Manufacturer_Part_Number (IS31FL3731-QFLS2-TR)
+~!Mouser Part Number (870-31FL3731-QFLS2TR)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Lumissil/IS31FL3731-QFLS2-TR?qs=NHTRUjBBRiOPbwMVKCCIoA%3D%3D)
+~!Arrow Part Number (IS31FL3731-QFLS2-TR)
+~!Link Arrow Price/Stock (https://www.arrow.com/en/products/is31fl3731-qfls2-tr/integrated-silicon-solution-inc?utm_currency=USD&region=nac)
+~!Link Datasheet (https://www.lumissil.com/assets/pdf/core/IS31FL3731_DS.pdf)
+~!Height (0.8mm)
+~!3D_Model (IS31FL3731-QFLS2-TR)
+IS31FL3731-QFLS2-TR
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 6.1!U 7.1!U 8.1!U 9.1!U 10.1!U 11.1!U 12.1!U 13.1!U 14.1!U 21.1!U 20.1!U 19.1!U 18.1!U 17.1!U 16.1!U 15.1!U 29.1!U 28.1!U 27.1!U 26.1!U 25.1!U 24.1!U 23.1!U 22.1!U 
